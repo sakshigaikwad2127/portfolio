@@ -3,7 +3,7 @@
 A sleek, responsive, and fully customizable **animated portfolio website** built using **React.js** and **Tailwind CSS**. 
 ## 🚀 Live Demo
 
-🔗 [View Portfolio Live](https://pruthvirajlokare0707.vercel.app/)
+🔗 [View Portfolio Live](https://sakshigaikwad.vercel.app/)
 
 ## 🛠️ Tech Stack
 
@@ -25,7 +25,7 @@ A sleek, responsive, and fully customizable **animated portfolio website** built
 ### 1. Clone the Repo
 
 ```bash
-git clone [https://github.com/Pruthvi0707/portfolio-website]
+git clone [https://github.com/sakshigaikwad2127/portfolio]
 cd your-repo-name
 ````
 
@@ -49,5 +49,5 @@ npm run build
 
 ## 🌟 Credits
 
-This project was created with ❤️ by [Pruthviraj Lokare](https://pruthvirajlokare0707.vercel.app/).
+This project was created with ❤️ by [Sakshi Gaikwad](https://sakshigaikwad.vercel.app/).
 If you like it, feel free to ⭐ this repository and share!
